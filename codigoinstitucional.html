@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMSAD 74 Magdalena Jaltepec - CECyTE Oaxaca</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f4f6f8;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(106, 13, 0.85), rgba(106, 13, 13, 0.85)), 
+                        url('fachada-emsad74.jpg') center/cover;
+            color: white;
+            text-align: center;
+            padding: 4rem 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero h2 {
+            font-size: 1.3rem;
+            color: #C9A961;
+            font-weight: 600;
+        }
+
+        .contenedor {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .seccion {
+            padding: 3rem 2rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .seccion h3 {
+            color: #6A0D0D;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .seccion h3:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #C9A961;
+            margin: 10px auto 0;
+        }
+
+        .invitacion {
+            font-size: 1.2rem;
+            text-align: center;
+            background: #e8f4fd;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 6px solid #003366;
+        }
+
+        .becas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .beca-card {
+            background: #fff9e6;
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            border: 2px solid #ffe69c;
+            transition: transform 0.3s;
+        }
+
+        .beca-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .beca-card i {
+            font-size: 2.5rem;
+            color: #6A0D0D;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .beca-card h4 {
+            color: #664d03;
+            margin-bottom: 0.5rem;
+        }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .galeria-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .galeria-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+
+        .galeria-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .galeria-item span {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(106, 13, 13, 0.9);
+            color: white;
+            padding: 0.8rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .video-contenedor {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .video-box {
+            background: #000;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .video-box video {
+            width: 100%;
+            display: block;
+        }
+
+        .video-box p {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem;
+            margin: 0;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .ventajas {
+            background: #1E5A3C;
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .ventajas h3 {
+            color: white;
+        }
+
+        .ventajas h3:after {
+            background: #C9A961;
+        }
+
+        .ventajas p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .ubicacion {
+            text-align: center;
+            background: #f8f9fa;
+        }
+
+        .mapa {
+            margin-top: 1.5rem;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 3px solid #6A0D0D;
+        }
+
+        .mapa iframe {
+            width: 100%;
+            height: 350px;
+            border: 0;
+        }
+
+        .contacto {
+            background: #6A0D0D;
+            color: white;
+            text-align: center;
+            padding: 2.5rem 2rem;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background: #25D366;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            background: #128C7E;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: #ccc;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.5rem; }
+            .seccion { padding: 2rem 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <!-- HERO CON IMAGEN DE FONDO -->
+        <header class="hero">
+            <h1>Colegio de Estudios Científicos y Tecnológicos del Estado de Oaxaca</h1>
+            <h2>EMSAD Núm. 74 - Magdalena Jaltepec, Nochixtlán</h2>
+        </header>
+
+        <!-- INVITACIÓN -->
+        <section class="seccion">
+            <div class="invitacion">
+                <p>El Colegio de Estudios Científicos y Tecnológicos del Estado de Oaxaca, <strong>Emsad-74 Magdalena Jaltepec te invita a formar parte de su centro educativo</strong>.</p>
+            </div>
+        </section>
+
+        <!-- BECAS -->
+        <section class="seccion">
+            <h3>Beneficios que te ofrecemos</h3>
+            <div class="becas">
+                <div class="beca-card">
+                    <i>🎓</i>
+                    <h4>Beca Benito Juárez</h4>
+                    <p>Del primer al último semestre</p>
+                </div>
+                <div class="beca-card">
+                    <i>🍽️</i>
+                    <h4>Beca de Comedor Comunitario</h4>
+                    <p>Apoyo alimenticio para estudiantes</p>
+                </div>
+                <div class="beca-card">
+                    <i>🏥</i>
+                    <h4>Afiliación al IMSS</h4>
+                    <p>Servicio médico para todos los alumnos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA DE INSTALACIONES -->
+        <section class="seccion">
+            <h3>Nuestras Instalaciones</h3>
+            <div class="galeria">
+                <div class="galeria-item">
+                    <img src="Sala de Computo.jpeg" alt="Sala de Computo EMSAD 74">
+                    <span>Sala de Computo</span>
+                </div>
+                <div class="galeria-item">
+                    <img src="Laboratorio.jpeg" alt="Laboratorio EMSAD 74">
+                    <span>Laboratorio</span>
+                </div>
+                <div class="galeria-item">
+                    <img src="Areas Deportivas.jpeg" alt="Areas Deportivas EMSAD 74">
+                    <span>Areas Deportivas</span>
+                </div>
+                <div class="galeria-item">
+                    <img src="Aulas.jpeg" alt="Aulas EMSAD 74">
+                    <span>Aulas para cada asignatura</span>
+                </div>
+                <div class="galeria-item">
+                    <img src="Cafeteria.jpeg" alt="Cafeteria EMSAD 74">
+                    <span>Cafeteria</span>
+                </div>
+                <div class="galeria-item">
+                    <img src="Areas Verdes.jpeg" alt="Areas Verdes EMSAD 74">
+                    <span>Areas Verdes</span>
+                </div>
+            </div>
+            <p style="text-align:center; margin-top:2rem; font-size:1.1rem;">
+                <strong>Y lo mejor es que contamos con excelentes docentes capacitados para cada una de las áreas.</strong>
+            </p>
+        </section>
+
+        <!-- VIDEOS DEL PLANTEL -->
+        <section class="seccion">
+            <h3>Conoce nuestro plantel</h3>
+            <div class="video-contenedor">
+                <div class="video-box">
+                    <video controls poster="poster-recorrido.jpg">
+                        <source src="recorrido-plantel.mp4" type="video/mp4">
+                    </video>
+                    <p>Vida Estudiantil</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- VENTAJAS -->
+        <section class="ventajas">
+            <h3>Tu futuro empieza aquí</h3>
+            <p>Al estudiar con nosotros podrás continuar con una carrera profesional en la institución de tu preferencia y obtener tu <strong>certificado de bachillerato</strong>.</p>
+        </section>
+
+        <!-- UBICACIÓN -->
+        <section class="seccion ubicacion">
+            <h3>Nos ubicamos en</h3>
+            <p style="font-size:1.2rem; margin-bottom:1rem;">
+                <strong>Magdalena Jaltepec</strong><br>
+                Calle 5 de Febrero esq. Eduardo Vasconcelos S/N<br>
+                Nochixtlán, Oaxaca
+            </p>
+                <!-- Reemplaza con el iframe de Google Maps del plantel -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.5!2d-97.2!3d17.4!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDI0JzAwLjAiTiA5N8KwMTInMDAuMCJX!5e0!3m2!1ses!2smx!4v1234567890" 
+                        allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contacto">
+            <h3>¿Listo para inscribirte?</h3>
+            <p>Solicita más información sobre el proceso de admisión</p>
+            <a href="https://wa.me/529511234567?text=Hola,%20quiero%20informes%20del%20EMSAD%2074%20Jaltepec" 
+               class="btn-whatsapp" target="_blank">
+                📱 Pedir Informes por WhatsApp
+            </a>
+        </section>
+
+        <footer>
+            <p>CECyTE Oaxaca - EMSAD Núm. 74 | Magdalena Jaltepec, Nochixtlán | Ciclo Escolar 2025-2026</p>
+        </footer>
+    </div>
+</body>
+</html>
